@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalla por la Paz: Conflictos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Battle Scene -->
+        <div class="battle-scene">
+            <!-- Enemy Side -->
+            <div class="character enemy-side">
+                <div class="stats-box enemy-stats">
+                    <h2 id="enemy-name">Monstruo</h2>
+                    <p id="enemy-type" class="type-badge">Tipo</p>
+                    <div class="hp-bar-container">
+                        <div class="hp-bar" id="enemy-hp-bar"></div>
+                    </div>
+                    <span class="hp-text" id="enemy-hp-text">100/100</span>
+                </div>
+                <div class="sprite-container" id="enemy-sprite">
+                    😠
+                </div>
+            </div>
+
+            <!-- Player Side -->
+            <div class="character player-side">
+                <div class="sprite-container player-sprite" id="player-sprite">
+                    🛡️
+                </div>
+                <div class="stats-box player-stats">
+                    <h2>El Mediador</h2>
+                    <div class="hp-bar-container">
+                        <div class="hp-bar" id="player-hp-bar"></div>
+                    </div>
+                    <span class="hp-text" id="player-hp-text">150/150</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- UI Panel -->
+        <div class="ui-panel">
+            <div class="dialogue-box" id="dialogue-box">
+                ¡Un conflicto salvaje apareció! ¿Qué harás?
+            </div>
+            <div class="action-menu" id="action-menu">
+                <button class="action-btn" data-action="intrapersonal">
+                    <span class="icon">🧘</span> Reflexión<br><small>(vs Intrapersonal)</small>
+                </button>
+                <button class="action-btn" data-action="interpersonal">
+                    <span class="icon">🤝</span> Diálogo<br><small>(vs Interpersonal)</small>
+                </button>
+                <button class="action-btn" data-action="intragrupal">
+                    <span class="icon">👥</span> Dinámica de Equipo<br><small>(vs Intragrupal)</small>
+                </button>
+                <button class="action-btn" data-action="intergrupal">
+                    <span class="icon">🏢</span> Negociación<br><small>(vs Intergrupal)</small>
+                </button>
+            </div>
+            <button class="next-btn" id="next-btn" style="display: none;">Siguiente Batalla</button>
+            <button class="next-btn" id="restart-btn" style="display: none;">Reiniciar Juego</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
